@@ -1,0 +1,51 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  background: #f0f9ff;
+  color: #0c4a6e;
+}
+.hero {
+  padding: 120px 20px 140px;
+  text-align: center; color: #fff;
+  background: linear-gradient(160deg, #0369a1 0%, #0ea5e9 50%, #f59e0b 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+.hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); text-shadow: 0 4px 20px rgba(0,0,0,.2); }
+.hero p { font-size: 1.25rem; margin-top: 10px; opacity: .95; }
+
+main { max-width: 1100px; margin: 0 auto; padding: 20px; }
+.title { text-align: center; font-size: 2rem; margin: 50px 0 30px; }
+
+.cities { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.city {
+  background: #fff; border-radius: 18px; overflow: hidden;
+  box-shadow: 0 8px 24px rgba(12,74,110,.1);
+  transition: transform .3s, box-shadow .3s;
+}
+.city:hover { transform: translateY(-8px) rotate(-1deg); box-shadow: 0 16px 36px rgba(12,74,110,.2); }
+.pic { height: 150px; display: grid; place-items: center; font-size: 4rem; }
+.samarqand .pic { background: linear-gradient(135deg, #1d4ed8, #22d3ee); }
+.buxoro .pic { background: linear-gradient(135deg, #b45309, #fbbf24); }
+.xiva .pic { background: linear-gradient(135deg, #c2410c, #fdba74); }
+.toshkent .pic { background: linear-gradient(135deg, #047857, #34d399); }
+.body { padding: 20px; }
+.body h3 { font-size: 1.4rem; margin-bottom: 8px; }
+.body p { color: #475569; line-height: 1.55; margin-bottom: 14px; }
+.tag { display: inline-block; background: #e0f2fe; padding: 5px 12px; border-radius: 20px; font-size: .85rem; }
+
+.tip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+.tip { background: #fff; border-left: 5px solid #f59e0b; padding: 20px; border-radius: 10px; }
+.tip p { margin-top: 8px; color: #475569; line-height: 1.5; }
+
+.route ol {
+  list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
+  margin-bottom: 50px;
+}
+.route li {
+  background: #0369a1; color: #fff; padding: 18px 26px; border-radius: 14px;
+  font-weight: bold; font-size: 1.1rem; text-align: center; position: relative;
+}
+.route li span { display: block; font-size: .8rem; font-weight: normal; opacity: .8; }
+.route li:not(:last-child)::after { content: "→"; position: absolute; right: -14px; top: 50%; transform: translateY(-50%); color: #0369a1; }
+
+footer { text-align: center; padding: 26px; background: #0c4a6e; color: #bae6fd; }
